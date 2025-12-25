@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <body>
+
+        <!-- <h1 id="head">Heading1</h1>
+        <div id="container">Hello
+            <p class="para">This is paragraph1</p>
+            <p class="para">This is paragraph2</p>
+            <p class="para">This is paragraph3</p>
+        
+        </div> -->
+
+        <div class="container">
+            <h1>This a Application Form</h1>
+            <p>Plz fill up these form</p>
+            Enter Your Name:<input type="text" id="fname" onchange="upper()">
+        </div>
+     
+        <button id="b" style="background-color:red;color:black;" onclick="green(this)">Submit</button>
+        <script>
+            //  document.body.innerHTML="some text acjkcsjb";
+
+            // var ele=document.getElementById("head");
+            // ele.innerHTML="I am a student";
+
+            // var arr=document.getElementsByClassName("para");
+            // arr[0].innerHTML="This is a new paragraph";
+
+        //     var arr=document.getElementsByTagName("p");
+        //     for(x=0;x<arr.length;x++)
+        // {
+        //     arr[x].innerHTML="THis is a paragraph of Tagname";
+        // }
+        // var a=document.getElementById("container");
+        //     var arr=a.parentNode;
+        //     for(x=0;x<arr.length;x++)
+        // {
+        //     arr[x].innerHTML="THIS is a paragaraapppph aaaaaafffffffff";
+        // }
+
+
+
+        function upper()
+        {
+            const a=document.getElementById("fname");
+            a.value=a.value.toUpperCase()
+        }
+        function greeen(obj){
+            obj.style.backgroundColor="green";
+        }
+
+        
+        </script>
+    </body>
+</html>
